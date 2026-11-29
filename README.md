@@ -1,5 +1,7 @@
 # Claude Code interview prep skill: STAR method answers from your own resume
 
+[![skills.sh](https://www.skills.sh/b/s77sh/interview-prep-pack)](https://www.skills.sh/s77sh/interview-prep-pack)
+
 I built **interview-prep-pack** for my own job hunt in October 2026, getting ready for remote AI search lead roles.
 
 It's a free [Claude Code](https://claude.com/claude-code) skill. It reads your resumes, your work and the job posting, then builds **one prep pack you can rehearse from**.
